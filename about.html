@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | Dr Car</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        dark: '#0A192F',
+                        darker: '#112240',
+                        primary: '#fbbf24',
+                    },
+                    fontFamily: {
+                        sans: ['Outfit', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body class="bg-dark text-slate-300 antialiased overflow-x-hidden">
+
+    <div id="loader">
+        <div class="spinner"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav id="navbar"
+        class="fixed w-full z-50 top-0 transition-all duration-300 py-4 px-6 md:px-12 bg-dark/80 backdrop-blur-md border-b border-white/5">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+            <a href="index.html" class="text-3xl font-bold flex items-center gap-2 text-white">
+                <img src="assets/images/logo.jpg" alt="Dr Car Logo"
+                    class="h-10 w-10 object-cover rounded-full border border-primary/20 shadow-md">
+                <span>Dr <span class="text-primary">Car</span></span>
+            </a>
+
+            <div class="hidden md:flex items-center gap-8 font-medium">
+                <a href="index.html" class="nav-link text-white hover:text-primary transition-colors">Home</a>
+                <a href="about.html" class="nav-link text-primary transition-colors active">About Us</a>
+                <a href="services.html" class="nav-link text-white hover:text-primary transition-colors">Services</a>
+                <a href="contact.html" class="nav-link text-white hover:text-primary transition-colors">Contact</a>
+                <a href="contact.html"
+                    class="bg-primary hover:bg-yellow-600 text-white px-6 py-2.5 rounded-full shadow-[0_0_15px_rgba(251,191,36,0.5)] transition-all font-semibold ml-4">Book
+                    Now</a>
+            </div>
+
+            <button id="mobile-menu-btn" class="md:hidden text-3xl text-white focus:outline-none">
+                <i class="ph ph-list"></i>
+            </button>
+        </div>
+
+        <div id="mobile-menu"
+            class="hidden md:hidden absolute top-full left-0 w-full glass shadow-xl rounded-b-2xl mt-2 py-4 flex flex-col items-center gap-4">
+            <a href="index.html" class="nav-link text-white text-lg">Home</a>
+            <a href="about.html" class="nav-link text-primary text-lg">About Us</a>
+            <a href="services.html" class="nav-link text-white text-lg">Services</a>
+            <a href="contact.html" class="nav-link text-white text-lg">Contact</a>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="pt-40 pb-20 relative bg-darker overflow-hidden">
+        <div class="absolute top-0 left-0 w-1/2 h-full bg-blue-500/5 blur-[120px] rounded-full"></div>
+        <div class="max-w-7xl mx-auto px-6 md:px-12 relative z-10 text-center">
+            <span class="text-primary font-bold tracking-widest uppercase text-sm mb-4 block">Our Story</span>
+            <h1 class="text-5xl md:text-6xl font-bold text-white mb-6">About <span class="text-gradient">Dr Car</span>
+            </h1>
+            <p class="text-xl text-slate-400 max-w-2xl mx-auto">
+                We are passionate mechanics dedicated to delivering the absolute best vehicle care with precision and
+                honesty.
+            </p>
+        </div>
+    </section>
+
+    <!-- Founder/Story Section -->
+    <section class="py-24 relative">
+        <div class="max-w-7xl mx-auto px-6 md:px-12 flex flex-col md:flex-row items-center gap-16">
+            <div class="w-full md:w-1/2" data-aos="fade-right">
+                <div class="grid grid-cols-2 gap-4">
+                    <img src="assets/images/service_engine.png" alt="Mechanic Work"
+                        class="w-full h-64 object-cover rounded-3xl mt-12">
+                    <img src="assets/images/service_oil.png" alt="Mechanic Work"
+                        class="w-full h-64 object-cover rounded-3xl">
+                </div>
+            </div>
+
+            <div class="w-full md:w-1/2" data-aos="fade-left">
+                <h2 class="text-3xl md:text-5xl font-bold text-white mb-6">Built on <span class="text-primary">Trust &
+                        Quality</span></h2>
+                <p class="text-slate-400 text-lg mb-6 leading-relaxed">
+                    Dr Car patan gaththe eka aramunak athuva. E thamai Sri Lanka vehikal ownerslata bayak nethuva unage
+                    vahanaya bara denna puluvan thenak hadana eka. With over 4+ years of dedicated experience, we treat
+                    every vehicle like our own.
+                </p>
+                <p class="text-slate-400 text-lg mb-8 leading-relaxed">
+                    Ape specialities thamai high-tech diagnostics and complex engine/hybrid repairs. Whether you want a
+                    simple dry service or a full engine rebuild, you'll get premium attention to detail.
+                </p>
+
+                <div class="p-6 bg-darker border border-slate-800 rounded-2xl flex gap-6 items-center shadow-lg">
+                    <div class="w-16 h-16 bg-primary/20 rounded-full flex items-center justify-center flex-shrink-0">
+                        <i class="ph ph-target text-3xl text-primary"></i>
+                    </div>
+                    <div>
+                        <h4 class="text-white font-bold text-xl mb-1">Our Mission</h4>
+                        <p class="text-slate-500 text-sm">To provide unparalleled automotive repair services securely,
+                            safely, and professionally.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Value Propositions -->
+    <section class="py-24 bg-darker relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-6 md:px-12 text-center">
+            <h2 class="text-3xl md:text-5xl font-bold text-white mb-16" data-aos="fade-up">Our Core <span
+                    class="text-gradient">Values</span></h2>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Value 1 -->
+                <div class="bg-dark p-8 rounded-3xl border border-slate-800" data-aos="fade-up" data-aos-delay="100">
+                    <i class="ph ph-handshake text-5xl text-primary mb-6"></i>
+                    <h3 class="text-2xl font-bold text-white mb-4">Honesty & Integrity</h3>
+                    <p class="text-slate-500">Api vahane thiyena lede boru kiyala salli ganne nehe. Hari lede hoyala
+                        uparima sadarana vedihat karanava.</p>
+                </div>
+
+                <!-- Value 2 -->
+                <div class="bg-dark p-8 rounded-3xl border border-slate-800" data-aos="fade-up" data-aos-delay="200">
+                    <i class="ph ph-medal text-5xl text-yellow-500 mb-6"></i>
+                    <h3 class="text-2xl font-bold text-white mb-4">Premium Quality</h3>
+                    <p class="text-slate-500">We never compromise with cheap spare parts. Original and high-quality
+                        parts are always guaranteed.</p>
+                </div>
+
+                <!-- Value 3 -->
+                <div class="bg-dark p-8 rounded-3xl border border-slate-800" data-aos="fade-up" data-aos-delay="300">
+                    <i class="ph ph-clock-countdown text-5xl text-blue-500 mb-6"></i>
+                    <h3 class="text-2xl font-bold text-white mb-4">On-Time Delivery</h3>
+                    <p class="text-slate-500">Oyage vahanaya kiyapu davasata vedeta hariyatama deela aethata bara denn
+                        api kapavila innava.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer (Same as Index) -->
+    <footer class="bg-[#050B14] py-16 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-6 md:px-12 grid grid-cols-1 md:grid-cols-4 gap-12">
+            <div>
+                <a href="index.html" class="text-3xl font-bold flex items-center gap-2 text-white mb-6">
+                    <img src="assets/images/logo.jpg" alt="Dr Car Logo"
+                        class="h-10 w-10 object-cover rounded-full border border-primary/20 shadow-md">
+                    <span>Dr <span class="text-primary">Car</span></span>
+                </a>
+                <p class="text-slate-500 mb-6 text-sm italic">
+                    "MBBS in motor mechanic"
+                </p>
+                <div class="flex gap-4">
+                    <a href="https://www.facebook.com/share/16zXqTHBxR/" target="_blank"
+                        class="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center text-white hover:bg-primary transition-colors"><i
+                            class="ph ph-facebook-logo"></i></a>
+                    <a href="https://www.instagram.com/ward001_bydr.car?igsh=MWdsdHB3OGF1dzF3NA==" target="_blank"
+                        class="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center text-white hover:bg-primary transition-colors"><i
+                            class="ph ph-instagram-logo"></i></a>
+                </div>
+            </div>
+
+            <div>
+                <h4 class="text-lg font-bold text-white mb-6">Quick Links</h4>
+                <ul class="space-y-3 text-slate-500 text-sm">
+                    <li><a href="index.html" class="hover:text-primary transition-colors">Home</a></li>
+                    <li><a href="about.html" class="hover:text-primary transition-colors">About Us</a></li>
+                    <li><a href="services.html" class="hover:text-primary transition-colors">Services</a></li>
+                    <li><a href="contact.html" class="hover:text-primary transition-colors">Contact</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h4 class="text-lg font-bold text-white mb-6">Our Services</h4>
+                <ul class="space-y-3 text-slate-500 text-sm">
+                    <li><a href="services.html#engine" class="hover:text-primary transition-colors">Engine Tune Ups</a>
+                    </li>
+                    <li><a href="services.html#hybrid" class="hover:text-primary transition-colors">Hybrid Repairs</a>
+                    </li>
+                    <li><a href="services.html#oil" class="hover:text-primary transition-colors">Dry Service (Oil
+                            Change)</a></li>
+                    <li><a href="services.html#electrical" class="hover:text-primary transition-colors">Electrical
+                            Repairs</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h4 class="text-lg font-bold text-white mb-6">Contact Info</h4>
+                <ul class="space-y-4 text-slate-500 text-sm">
+                    <li class="flex gap-3 items-start">
+                        <i class="ph ph-map-pin text-primary text-xl mt-0.5"></i>
+                        <span>49/1, Kohilawatta,<br>Angoda.</span>
+                    </li>
+                    <li class="flex gap-3 items-center">
+                        <i class="ph ph-phone text-primary text-xl"></i>
+                        <span>076 753 6069<br>077 336 4720</span>
+                    </li>
+                    <li class="flex gap-3 items-center">
+                        <i class="ph ph-envelope text-primary text-xl"></i>
+                        <span>cardoctors2021@gmail.com</span>
+                    </li>
+                    <li class="flex gap-3 items-start">
+                        <i class="ph ph-clock text-primary text-xl mt-0.5"></i>
+                        <span>Mon-Fri: 8.30 AM - 5.00 PM<br>Sat: 9.00 AM - 2.00 PM</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <div
+            class="max-w-7xl mx-auto px-6 md:px-12 mt-16 pt-8 border-t border-slate-800 text-center text-slate-600 text-sm">
+            &copy; 2026 Dr Car Auto Repair. All rights reserved.
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>
